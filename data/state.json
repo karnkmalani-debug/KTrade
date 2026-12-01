@@ -136,6 +136,15 @@
    ],
    "runs": [
     {
+     "date": "2026-12-02",
+     "time": "Wed, 02 Dec 2026, 03:58",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
+    {
      "date": "2026-11-30",
      "time": "Mon, 30 Nov 2026, 20:42",
      "view": "Commodities are in a broad risk-off phase. Gold and silver are near 15-month lows on a stronger dollar and Fed tightening expectations, and the broad index is oversold. Oil is heading for its first monthly drop since June on glut fears, but Gulf shipping attacks are limiting the fall. I'm holding the two positions, both well above their stop-losses, and keeping the large cash buffer. Entry costs are high and no oversold ETF shows a trend reversal yet.",
@@ -744,7 +753,7 @@
     "worstMonthLossINR": -1098
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-11-30",
+   "lastRunDate": "2026-12-02",
    "lastRunWeek": "2026-11-30"
   },
   "longterm": {
@@ -1298,6 +1307,15 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-02",
+     "time": "Wed, 02 Dec 2026, 03:58",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
     {
      "date": "2026-11-30",
      "time": "Mon, 30 Nov 2026, 20:43",
@@ -1918,7 +1936,7 @@
     "worstMonthLossINR": -1070
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-11-30",
+   "lastRunDate": "2026-12-02",
    "lastRunWeek": "2026-11-30"
   }
  },
@@ -2330,7 +2348,7 @@
    "time": 1796051579
   }
  },
- "fx": 92.29,
+ "fx": 92.49,
  "lastCheck": "Tue, 01 Dec 2026, 04:49",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -2400,5 +2418,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Tue, 01 Dec 2026, 04:49"
+ "updatedAt": "Wed, 02 Dec 2026, 03:58"
 }
