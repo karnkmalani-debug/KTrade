@@ -136,6 +136,15 @@
    ],
    "runs": [
     {
+     "date": "2026-12-03",
+     "time": "Thu, 03 Dec 2026, 09:11",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
+    {
      "date": "2026-12-02",
      "time": "Wed, 02 Dec 2026, 03:58",
      "view": "Market closed today (holiday/weekend) — no trades.",
@@ -758,7 +767,7 @@
     "worstMonthLossINR": -1140
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-02",
+   "lastRunDate": "2026-12-03",
    "lastRunWeek": "2026-11-30"
   },
   "longterm": {
@@ -1317,6 +1326,15 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-03",
+     "time": "Thu, 03 Dec 2026, 09:11",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
     {
      "date": "2026-12-02",
      "time": "Wed, 02 Dec 2026, 03:58",
@@ -1951,7 +1969,7 @@
     "worstMonthLossINR": -1084
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-02",
+   "lastRunDate": "2026-12-03",
    "lastRunWeek": "2026-11-30"
   }
  },
@@ -2363,7 +2381,7 @@
    "time": 1796051579
   }
  },
- "fx": 93.13,
+ "fx": 93.03,
  "lastCheck": "Wed, 02 Dec 2026, 13:23",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -2433,5 +2451,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Wed, 02 Dec 2026, 13:23"
+ "updatedAt": "Thu, 03 Dec 2026, 09:11"
 }
