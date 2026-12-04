@@ -2036,15 +2036,15 @@
    "price": 293.94,
    "cur": "INR",
    "inr": 293.94,
-   "prevClose": 292.67999267578125,
+   "prevClose": 292.6499938964844,
    "time": 1796378398
   },
   "DBC": {
-   "price": 29.96,
+   "price": 29.73,
    "cur": "USD",
-   "inr": 2785.38,
-   "prevClose": 30.200000762939453,
-   "time": 1796331600
+   "inr": 2764,
+   "prevClose": 29.959999084472656,
+   "time": 1796410634
   },
   "GLD": {
    "price": 342.82,
@@ -2068,11 +2068,11 @@
    "time": 1796331600
   },
   "BNO": {
-   "price": 60.72,
+   "price": 60.02,
    "cur": "USD",
-   "inr": 5645.14,
-   "prevClose": 62.63999938964844,
-   "time": 1796331600
+   "inr": 5580.52,
+   "prevClose": 60.720001220703125,
+   "time": 1796410607
   },
   "UNG": {
    "price": 10.31,
@@ -2089,11 +2089,11 @@
    "time": 1796331600
   },
   "DBA": {
-   "price": 26.6,
+   "price": 26.47,
    "cur": "USD",
-   "inr": 2473,
-   "prevClose": 26.6299991607666,
-   "time": 1796331600
+   "inr": 2460.92,
+   "prevClose": 26.600000381469727,
+   "time": 1796410674
   },
   "PDBC": {
    "price": 13.38,
@@ -2127,7 +2127,7 @@
    "price": 102.56,
    "cur": "INR",
    "inr": 102.56,
-   "prevClose": 103.62999725341797,
+   "prevClose": 102.22000122070312,
    "time": 1796378400
   },
   "SILVERBEES.NS": {
@@ -2138,11 +2138,11 @@
    "time": 1796360811
   },
   "VOO": {
-   "price": 679.48,
+   "price": 669.66,
    "cur": "USD",
-   "inr": 63171.26,
-   "prevClose": 679.1699829101562,
-   "time": 1796331600
+   "inr": 62258.48,
+   "prevClose": 679.47998046875,
+   "time": 1796410675
   },
   "JUNIORBEES.NS": {
    "price": 793.39,
@@ -2162,7 +2162,7 @@
    "price": 1663,
    "cur": "INR",
    "inr": 1663,
-   "prevClose": 1643,
+   "prevClose": 1650,
    "time": 1796378321
   },
   "RELIANCE.NS": {
@@ -2222,25 +2222,25 @@
    "time": 1796032777
   },
   "QQQ": {
-   "price": 672.16,
+   "price": 655.77,
    "cur": "USD",
-   "inr": 62490.72,
-   "prevClose": 666.260009765625,
-   "time": 1796331600
+   "inr": 60966.94,
+   "prevClose": 672.1599731445312,
+   "time": 1796410677
   },
   "VXUS": {
-   "price": 81.29,
+   "price": 80.56,
    "cur": "USD",
-   "inr": 7557.53,
-   "prevClose": 81.05999755859375,
-   "time": 1796331600
+   "inr": 7489.2,
+   "prevClose": 81.29000091552734,
+   "time": 1796410677
   },
   "MSFT": {
-   "price": 467.11,
+   "price": 447.84,
    "cur": "USD",
-   "inr": 43427.22,
-   "prevClose": 476.5400085449219,
-   "time": 1796331601
+   "inr": 41635.68,
+   "prevClose": 467.1099853515625,
+   "time": 1796410676
   },
   "AAPL": {
    "price": 356.64,
@@ -2271,11 +2271,11 @@
    "time": 1796331600
   },
   "BRK-B": {
-   "price": 574.46,
+   "price": 580.14,
    "cur": "USD",
-   "inr": 53407.55,
-   "prevClose": 575.9600219726562,
-   "time": 1796331602
+   "inr": 53935.62,
+   "prevClose": 574.4600219726562,
+   "time": 1796410676
   },
   "JPM": {
    "price": 325.81,
@@ -2309,7 +2309,7 @@
    "price": 3354.3,
    "cur": "INR",
    "inr": 3354.3,
-   "prevClose": 3445,
+   "prevClose": 3450,
    "time": 1796378325
   },
   "DIXON.NS": {
@@ -2337,28 +2337,28 @@
    "price": 420.55,
    "cur": "INR",
    "inr": 420.55,
-   "prevClose": 424.20001220703125,
+   "prevClose": 417.5,
    "time": 1796378326
   },
   "HAL.NS": {
    "price": 5452,
    "cur": "INR",
    "inr": 5452,
-   "prevClose": 5470,
+   "prevClose": 5460,
    "time": 1796378325
   },
   "ETERNAL.NS": {
    "price": 371.45,
    "cur": "INR",
    "inr": 371.45,
-   "prevClose": 375.95001220703125,
+   "prevClose": 373.6000061035156,
    "time": 1796378324
   },
   "CDSL.NS": {
    "price": 1434,
    "cur": "INR",
    "inr": 1434,
-   "prevClose": 1430.300048828125,
+   "prevClose": 1425,
    "time": 1796378328
   },
   "KPITTECH.NS": {
@@ -2440,7 +2440,7 @@
   }
  },
  "fx": 92.97,
- "lastCheck": "Fri, 04 Dec 2026, 19:30",
+ "lastCheck": "Sat, 05 Dec 2026, 00:27",
  "settings": {
   "model": "claude-sonnet-5-5",
   "paused": false,
@@ -2509,5 +2509,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Fri, 04 Dec 2026, 19:30"
+ "updatedAt": "Sat, 05 Dec 2026, 00:27"
 }
