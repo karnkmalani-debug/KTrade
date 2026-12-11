@@ -2197,18 +2197,18 @@
  },
  "prices": {
   "NIFTYBEES.NS": {
-   "price": 296.03,
+   "price": 294.05,
    "cur": "INR",
-   "inr": 296.03,
-   "prevClose": 295.1000061035156,
-   "time": 1796810402
+   "inr": 294.05,
+   "prevClose": 296.2900085449219,
+   "time": 1796896801
   },
   "DBC": {
-   "price": 29.73,
+   "price": 29.31,
    "cur": "USD",
-   "inr": 2747.85,
-   "prevClose": 29.540000915527344,
-   "time": 1796850000
+   "inr": 2715.78,
+   "prevClose": 29.729999542236328,
+   "time": 1796936400
   },
   "GLD": {
    "price": 346.72,
@@ -2232,11 +2232,11 @@
    "time": 1796838517
   },
   "BNO": {
-   "price": 58.87,
+   "price": 58.76,
    "cur": "USD",
-   "inr": 5441.18,
-   "prevClose": 59.41999816894531,
-   "time": 1796850000
+   "inr": 5444.53,
+   "prevClose": 58.869998931884766,
+   "time": 1796936400
   },
   "UNG": {
    "price": 10.31,
@@ -2253,11 +2253,11 @@
    "time": 1796838478
   },
   "DBA": {
-   "price": 26.32,
+   "price": 26.28,
    "cur": "USD",
-   "inr": 2432.68,
+   "inr": 2435.03,
    "prevClose": 26.31999969482422,
-   "time": 1796850000
+   "time": 1796936400
   },
   "PDBC": {
    "price": 13.26,
@@ -2288,11 +2288,11 @@
    "time": 1796838526
   },
   "GOLDBEES.NS": {
-   "price": 105.57,
+   "price": 105.45,
    "cur": "INR",
-   "inr": 105.57,
-   "prevClose": 106.0999984741211,
-   "time": 1796810403
+   "inr": 105.45,
+   "prevClose": 105.63999938964844,
+   "time": 1796896802
   },
   "SILVERBEES.NS": {
    "price": 148.24,
@@ -2302,11 +2302,11 @@
    "time": 1796810399
   },
   "VOO": {
-   "price": 666.08,
+   "price": 646.73,
    "cur": "USD",
-   "inr": 61563.78,
-   "prevClose": 665.8800048828125,
-   "time": 1796850000
+   "inr": 59924.06,
+   "prevClose": 666.0800170898438,
+   "time": 1796936400
   },
   "JUNIORBEES.NS": {
    "price": 795.52,
@@ -2323,11 +2323,11 @@
    "time": 1796638103
   },
   "ICICIBANK.NS": {
-   "price": 1665.3,
+   "price": 1660,
    "cur": "INR",
-   "inr": 1665.3,
-   "prevClose": 1652.199951171875,
-   "time": 1796810901
+   "inr": 1660,
+   "prevClose": 1665.300048828125,
+   "time": 1796897375
   },
   "RELIANCE.NS": {
    "price": 1339,
@@ -2386,25 +2386,25 @@
    "time": 1796638103
   },
   "QQQ": {
-   "price": 653.69,
+   "price": 632.6,
    "cur": "USD",
-   "inr": 60418.61,
-   "prevClose": 649.72998046875,
-   "time": 1796850001
+   "inr": 58614.82,
+   "prevClose": 653.6900024414062,
+   "time": 1796936400
   },
   "VXUS": {
-   "price": 80.69,
+   "price": 78.13,
    "cur": "USD",
-   "inr": 7457.93,
-   "prevClose": 80.27999877929688,
-   "time": 1796850001
+   "inr": 7239.29,
+   "prevClose": 80.69000244140625,
+   "time": 1796936400
   },
   "MSFT": {
-   "price": 457.89,
+   "price": 441.6,
    "cur": "USD",
-   "inr": 42321.4,
-   "prevClose": 476.8800048828125,
-   "time": 1796850001
+   "inr": 40917.33,
+   "prevClose": 457.8900146484375,
+   "time": 1796936401
   },
   "AAPL": {
    "price": 350.41,
@@ -2435,11 +2435,11 @@
    "time": 1796838545
   },
   "BRK-B": {
-   "price": 571.49,
+   "price": 563.55,
    "cur": "USD",
-   "inr": 52821.11,
-   "prevClose": 577.3699951171875,
-   "time": 1796850002
+   "inr": 52216.85,
+   "prevClose": 571.489990234375,
+   "time": 1796936402
   },
   "JPM": {
    "price": 316.07,
@@ -2470,11 +2470,11 @@
    "time": 1796810395
   },
   "TRENT.NS": {
-   "price": 3295,
+   "price": 3245.7,
    "cur": "INR",
-   "inr": 3295,
-   "prevClose": 3321.10009765625,
-   "time": 1796810901
+   "inr": 3245.7,
+   "prevClose": 3295,
+   "time": 1796897375
   },
   "DIXON.NS": {
    "price": 12895,
@@ -2498,32 +2498,32 @@
    "time": 1796810901
   },
   "BEL.NS": {
-   "price": 411.7,
+   "price": 419.3,
    "cur": "INR",
-   "inr": 411.7,
-   "prevClose": 420.8999938964844,
-   "time": 1796810901
+   "inr": 419.3,
+   "prevClose": 411.70001220703125,
+   "time": 1796897375
   },
   "HAL.NS": {
-   "price": 5438,
+   "price": 5475,
    "cur": "INR",
-   "inr": 5438,
-   "prevClose": 5445,
-   "time": 1796810901
+   "inr": 5475,
+   "prevClose": 5438,
+   "time": 1796897375
   },
   "ETERNAL.NS": {
-   "price": 402.35,
+   "price": 406.65,
    "cur": "INR",
-   "inr": 402.35,
-   "prevClose": 379,
-   "time": 1796810901
+   "inr": 406.65,
+   "prevClose": 402.3500061035156,
+   "time": 1796897375
   },
   "CDSL.NS": {
-   "price": 1433,
+   "price": 1433.9,
    "cur": "INR",
-   "inr": 1433,
-   "prevClose": 1416,
-   "time": 1796810901
+   "inr": 1433.9,
+   "prevClose": 1433,
+   "time": 1796897375
   },
   "KPITTECH.NS": {
    "price": 588,
@@ -2604,7 +2604,7 @@
   }
  },
  "fx": 92.66,
- "lastCheck": "Thu, 10 Dec 2026, 06:19",
+ "lastCheck": "Fri, 11 Dec 2026, 08:49",
  "settings": {
   "model": "claude-sonnet-5-5",
   "paused": false,
@@ -2673,5 +2673,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Fri, 11 Dec 2026, 01:00"
+ "updatedAt": "Fri, 11 Dec 2026, 08:49"
 }
