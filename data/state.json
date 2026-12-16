@@ -142,6 +142,15 @@
    ],
    "runs": [
     {
+     "date": "2026-12-16",
+     "time": "Wed, 16 Dec 2026, 05:43",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
+    {
      "date": "2026-12-15",
      "time": "Tue, 15 Dec 2026, 02:11",
      "view": "Market closed today (holiday/weekend) — no trades.",
@@ -904,7 +913,7 @@
     "worstMonthLossINR": -335
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-15",
+   "lastRunDate": "2026-12-16",
    "lastRunWeek": "2026-12-07"
   },
   "longterm": {
@@ -1492,6 +1501,15 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-16",
+     "time": "Wed, 16 Dec 2026, 05:43",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
     {
      "date": "2026-12-15",
      "time": "Tue, 15 Dec 2026, 02:11",
@@ -2248,7 +2266,7 @@
     "worstMonthLossINR": -1077
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-15",
+   "lastRunDate": "2026-12-16",
    "lastRunWeek": "2026-12-07"
   }
  },
@@ -2660,7 +2678,7 @@
    "time": 1796838544
   }
  },
- "fx": 92.11,
+ "fx": 91.98,
  "lastCheck": "Tue, 15 Dec 2026, 13:03 — Stop-loss: sold BNO",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -2730,5 +2748,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Tue, 15 Dec 2026, 13:03"
+ "updatedAt": "Wed, 16 Dec 2026, 05:43"
 }
