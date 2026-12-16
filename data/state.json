@@ -923,7 +923,7 @@
   },
   "longterm": {
    "id": "longterm",
-   "cash": 944.8773430924982,
+   "cash": 2575.7273930924985,
    "holdings": {
     "NIFTYBEES.NS": {
      "qty": 11,
@@ -936,7 +936,7 @@
      "since": "2026-10-26"
     },
     "ICICIBANK.NS": {
-     "qty": 2,
+     "qty": 1,
      "avg": 1404.103,
      "since": "2026-10-26"
     },
@@ -962,6 +962,17 @@
     }
    },
    "trades": [
+    {
+     "date": "2026-12-16",
+     "side": "SELL",
+     "sym": "ICICIBANK.NS",
+     "qty": 1,
+     "price": 1633.3,
+     "fee": 2.45,
+     "pnl": 226.75,
+     "reason": "Trim position above the 15% cap and reduce bank overlap with NIFTYBEES; take partial profit",
+     "conf": 0.6
+    },
     {
      "date": "2026-11-16",
      "side": "BUY",
@@ -1044,6 +1055,33 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-16",
+     "time": "Wed, 16 Dec 2026, 20:46",
+     "view": "Global risk-off: US inflation has revived Fed-hawkish fears, and AI/tech stocks like MSFT and NVDA are under heavy pressure, which is also hitting Indian IT and financials. India has held up better than the US and international ETFs. I'm staying patient with low turnover and only fixing the ICICI Bank over-concentration.",
+     "actions": [
+      {
+       "action": "SELL",
+       "symbol": "ICICIBANK.NS",
+       "qty": 1,
+       "confidence": 0.6,
+       "reason": "Trim position above the 15% cap and reduce bank overlap with NIFTYBEES; take partial profit"
+      },
+      {
+       "action": "BUY",
+       "symbol": "V",
+       "amount_inr": 1900,
+       "confidence": 0.55,
+       "reason": "Add a high-quality compounder in payments, a sector the portfolio lacks; strong 6m momentum and low volatility vs tech"
+      }
+     ],
+     "log": [
+      "Sold ICICIBANK",
+      "Skipped BUY V: confidence 0.55"
+     ],
+     "estCostUSD": 0.1,
+     "manual": false
+    },
     {
      "date": "2026-12-07",
      "time": "Mon, 07 Dec 2026, 20:32",
@@ -1317,8 +1355,8 @@
     },
     {
      "date": "2026-12-16",
-     "value": 19222.09,
-     "bench": 20103.01
+     "value": 19170.81,
+     "bench": 20108.18
     }
    ],
    "bench": {
@@ -1334,25 +1372,25 @@
    },
    "risk": {
     "date": "2026-12-16",
-    "value": 19222,
-    "cashPct": 4.92,
+    "value": 19171,
+    "cashPct": 13.44,
     "largest": {
-     "symbol": "ICICIBANK",
-     "pct": 17.09
+     "symbol": "NIFTYBEES",
+     "pct": 16.83
     },
-    "volPct": 9.33,
-    "worstDayPct": -1.55,
-    "worstMonthPct": -4.4,
-    "avgCorr": 0.11,
+    "volPct": 8.98,
+    "worstDayPct": -1.49,
+    "worstMonthPct": -5.08,
+    "avgCorr": 0.14,
     "byMarket": {
-     "India": 45.72,
-     "US": 49.37
+     "India": 37.09,
+     "US": 49.47
     },
-    "worstMonthLossINR": -845
+    "worstMonthLossINR": -975
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-07",
-   "lastRunWeek": "2026-12-07"
+   "lastRunDate": "2026-12-16",
+   "lastRunWeek": "2026-12-14"
   },
   "aggressive": {
    "id": "aggressive",
@@ -2287,11 +2325,11 @@
  },
  "prices": {
   "NIFTYBEES.NS": {
-   "price": 293.97,
+   "price": 293.26,
    "cur": "INR",
-   "inr": 293.97,
-   "prevClose": 294.8800048828125,
-   "time": 1797396224
+   "inr": 293.26,
+   "prevClose": 295.80999755859375,
+   "time": 1797415202
   },
   "DBC": {
    "price": 28.4,
@@ -2301,11 +2339,11 @@
    "time": 1797368400
   },
   "GLD": {
-   "price": 346.72,
+   "price": 332.2,
    "cur": "USD",
-   "inr": 32046.2,
-   "prevClose": 344.6099853515625,
-   "time": 1796838533
+   "inr": 30589.44,
+   "prevClose": 339.1300048828125,
+   "time": 1797434195
   },
   "SLV": {
    "price": 41.43,
@@ -2378,11 +2416,11 @@
    "time": 1796838526
   },
   "GOLDBEES.NS": {
-   "price": 103.13,
+   "price": 102.36,
    "cur": "INR",
-   "inr": 103.13,
-   "prevClose": 103.16999816894531,
-   "time": 1797396225
+   "inr": 102.36,
+   "prevClose": 103.37999725341797,
+   "time": 1797415203
   },
   "SILVERBEES.NS": {
    "price": 148.24,
@@ -2392,165 +2430,165 @@
    "time": 1796810399
   },
   "VOO": {
-   "price": 633.02,
+   "price": 635.72,
    "cur": "USD",
-   "inr": 58320.13,
-   "prevClose": 648.4299926757812,
-   "time": 1797368400
+   "inr": 58536.64,
+   "prevClose": 633.02001953125,
+   "time": 1797434193
   },
   "JUNIORBEES.NS": {
-   "price": 795.52,
+   "price": 788.48,
    "cur": "INR",
-   "inr": 795.52,
-   "prevClose": 794.1199951171875,
-   "time": 1796637598
+   "inr": 788.48,
+   "prevClose": 795.1699829101562,
+   "time": 1797415202
   },
   "HDFCBANK.NS": {
-   "price": 869,
+   "price": 879,
    "cur": "INR",
-   "inr": 869,
-   "prevClose": 862.0999755859375,
-   "time": 1796638103
+   "inr": 879,
+   "prevClose": 874.2000122070312,
+   "time": 1797415751
   },
   "ICICIBANK.NS": {
-   "price": 1642.5,
+   "price": 1633.3,
    "cur": "INR",
-   "inr": 1642.5,
+   "inr": 1633.3,
    "prevClose": 1667.5,
-   "time": 1797396219
+   "time": 1797415751
   },
   "RELIANCE.NS": {
-   "price": 1339,
+   "price": 1240,
    "cur": "INR",
-   "inr": 1339,
-   "prevClose": 1341.5999755859375,
-   "time": 1796638103
+   "inr": 1240,
+   "prevClose": 1271,
+   "time": 1797415751
   },
   "TCS.NS": {
-   "price": 2664.6,
+   "price": 2562.1,
    "cur": "INR",
-   "inr": 2664.6,
-   "prevClose": 2546,
-   "time": 1796638103
+   "inr": 2562.1,
+   "prevClose": 2630,
+   "time": 1797415751
   },
   "INFY.NS": {
-   "price": 1221.9,
+   "price": 1127.8,
    "cur": "INR",
-   "inr": 1221.9,
-   "prevClose": 1171.300048828125,
-   "time": 1796638103
+   "inr": 1127.8,
+   "prevClose": 1164.0999755859375,
+   "time": 1797415751
   },
   "BHARTIARTL.NS": {
-   "price": 2055,
+   "price": 2020.8,
    "cur": "INR",
-   "inr": 2055,
-   "prevClose": 2049,
-   "time": 1796638103
+   "inr": 2020.8,
+   "prevClose": 2021.199951171875,
+   "time": 1797415751
   },
   "LT.NS": {
-   "price": 4150,
+   "price": 4290,
    "cur": "INR",
-   "inr": 4150,
-   "prevClose": 4110.7001953125,
-   "time": 1796638103
+   "inr": 4290,
+   "prevClose": 4261,
+   "time": 1797415751
   },
   "BAJFINANCE.NS": {
-   "price": 1087.9,
+   "price": 1079.2,
    "cur": "INR",
-   "inr": 1087.9,
-   "prevClose": 1060.5,
-   "time": 1796638103
+   "inr": 1079.2,
+   "prevClose": 1094.699951171875,
+   "time": 1797415751
   },
   "TITAN.NS": {
-   "price": 4668.4,
+   "price": 4734,
    "cur": "INR",
-   "inr": 4668.4,
-   "prevClose": 4575,
-   "time": 1796638103
+   "inr": 4734,
+   "prevClose": 4784.5,
+   "time": 1797415751
   },
   "SUNPHARMA.NS": {
-   "price": 1915,
+   "price": 2084.3,
    "cur": "INR",
-   "inr": 1915,
-   "prevClose": 1872.4000244140625,
-   "time": 1796638103
+   "inr": 2084.3,
+   "prevClose": 2042.5999755859375,
+   "time": 1797415751
   },
   "QQQ": {
-   "price": 626.53,
+   "price": 634.99,
    "cur": "USD",
-   "inr": 57722.21,
-   "prevClose": 640.5700073242188,
-   "time": 1797368401
+   "inr": 58469.88,
+   "prevClose": 626.530029296875,
+   "time": 1797434195
   },
   "VXUS": {
-   "price": 76.59,
+   "price": 76.44,
    "cur": "USD",
-   "inr": 7056.24,
-   "prevClose": 78.26000213623047,
-   "time": 1797368400
+   "inr": 7038.6,
+   "prevClose": 76.58999633789062,
+   "time": 1797434194
   },
   "MSFT": {
-   "price": 422.28,
+   "price": 421.81,
    "cur": "USD",
-   "inr": 38904.66,
-   "prevClose": 439.9100036621094,
-   "time": 1797368401
+   "inr": 38839.8,
+   "prevClose": 422.2799987792969,
+   "time": 1797434194
   },
   "AAPL": {
-   "price": 350.41,
+   "price": 325.76,
    "cur": "USD",
-   "inr": 32488.26,
-   "prevClose": 345.8699951171875,
-   "time": 1796655731
+   "inr": 29996.44,
+   "prevClose": 327.67999267578125,
+   "time": 1797434195
   },
   "GOOGL": {
-   "price": 289.58,
+   "price": 261.98,
    "cur": "USD",
-   "inr": 26848.41,
-   "prevClose": 285.3900146484375,
-   "time": 1796655731
+   "inr": 24123.12,
+   "prevClose": 262.57000732421875,
+   "time": 1797434195
   },
   "AMZN": {
-   "price": 255.32,
+   "price": 248.18,
    "cur": "USD",
-   "inr": 23671.99,
-   "prevClose": 254.52000427246094,
-   "time": 1796655731
+   "inr": 22852.41,
+   "prevClose": 250.8699951171875,
+   "time": 1797434196
   },
   "NVDA": {
-   "price": 132.48,
+   "price": 121.28,
    "cur": "USD",
-   "inr": 12244.73,
-   "prevClose": 129.86000061035156,
-   "time": 1796838545
+   "inr": 11167.46,
+   "prevClose": 119.22000122070312,
+   "time": 1797434196
   },
   "BRK-B": {
-   "price": 554.25,
+   "price": 553.29,
    "cur": "USD",
-   "inr": 51063.05,
-   "prevClose": 560.719970703125,
-   "time": 1797368483
+   "inr": 50946.94,
+   "prevClose": 554.25,
+   "time": 1797434188
   },
   "JPM": {
-   "price": 316.07,
+   "price": 290.44,
    "cur": "USD",
-   "inr": 29304.43,
-   "prevClose": 317.8500061035156,
-   "time": 1796655728
+   "inr": 26743.72,
+   "prevClose": 290.4100036621094,
+   "time": 1797434196
   },
   "V": {
-   "price": 436.74,
+   "price": 417.12,
    "cur": "USD",
-   "inr": 40491.89,
-   "prevClose": 430.9700012207031,
-   "time": 1796655731
+   "inr": 38407.95,
+   "prevClose": 417.05999755859375,
+   "time": 1797434196
   },
   "BND": {
-   "price": 70.89,
+   "price": 71.44,
    "cur": "USD",
-   "inr": 6573.03,
-   "prevClose": 70.91000366210938,
-   "time": 1796655715
+   "inr": 6577.83,
+   "prevClose": 71.55000305175781,
+   "time": 1797434194
   },
   "MID150BEES.NS": {
    "price": 237.9,
@@ -2693,7 +2731,7 @@
    "time": 1796838544
   }
  },
- "fx": 92.13,
+ "fx": 92.08,
  "lastCheck": "Wed, 16 Dec 2026, 10:13",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -2763,5 +2801,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Wed, 16 Dec 2026, 10:13"
+ "updatedAt": "Wed, 16 Dec 2026, 20:46"
 }
