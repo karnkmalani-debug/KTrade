@@ -2528,15 +2528,15 @@
    "price": 291.73,
    "cur": "INR",
    "inr": 291.73,
-   "prevClose": 292.6199951171875,
+   "prevClose": 293.260009765625,
    "time": 1797847201
   },
   "DBC": {
-   "price": 29.17,
+   "price": 28.42,
    "cur": "USD",
-   "inr": 2694.14,
-   "prevClose": 29.190000534057617,
-   "time": 1797627600
+   "inr": 2624.87,
+   "prevClose": 29.170000076293945,
+   "time": 1797882370
   },
   "GLD": {
    "price": 333.99,
@@ -2581,11 +2581,11 @@
    "time": 1797627600
   },
   "DBA": {
-   "price": 26.24,
+   "price": 25.76,
    "cur": "USD",
-   "inr": 2423.53,
-   "prevClose": 26.049999237060547,
-   "time": 1797627600
+   "inr": 2379.19,
+   "prevClose": 26.239999771118164,
+   "time": 1797882381
   },
   "PDBC": {
    "price": 13.06,
@@ -2619,7 +2619,7 @@
    "price": 102.4,
    "cur": "INR",
    "inr": 102.4,
-   "prevClose": 103.04000091552734,
+   "prevClose": 102.36000061035156,
    "time": 1797847203
   },
   "SILVERBEES.NS": {
@@ -2630,11 +2630,11 @@
    "time": 1797847200
   },
   "VOO": {
-   "price": 670.7,
+   "price": 671.6,
    "cur": "USD",
-   "inr": 61945.85,
-   "prevClose": 660.9500122070312,
-   "time": 1797627600
+   "inr": 62029.16,
+   "prevClose": 670.7000122070312,
+   "time": 1797882394
   },
   "JUNIORBEES.NS": {
    "price": 781.66,
@@ -2654,7 +2654,7 @@
    "price": 1624.4,
    "cur": "INR",
    "inr": 1624.4,
-   "prevClose": 1636.300048828125,
+   "prevClose": 1659.5,
    "time": 1797847742
   },
   "RELIANCE.NS": {
@@ -2714,25 +2714,25 @@
    "time": 1797847742
   },
   "QQQ": {
-   "price": 677.9,
+   "price": 675.86,
    "cur": "USD",
-   "inr": 62610.84,
-   "prevClose": 667.3900146484375,
-   "time": 1797627601
+   "inr": 62421.97,
+   "prevClose": 677.9000244140625,
+   "time": 1797882395
   },
   "VXUS": {
-   "price": 76.92,
+   "price": 77.5,
    "cur": "USD",
-   "inr": 7104.33,
-   "prevClose": 78.52999877929688,
-   "time": 1797627601
+   "inr": 7158.36,
+   "prevClose": 76.91999816894531,
+   "time": 1797882393
   },
   "MSFT": {
-   "price": 452.15,
+   "price": 458.81,
    "cur": "USD",
-   "inr": 41760.57,
-   "prevClose": 439.20001220703125,
-   "time": 1797627601
+   "inr": 42375.51,
+   "prevClose": 452.1499938964844,
+   "time": 1797882393
   },
   "AAPL": {
    "price": 337.76,
@@ -2763,11 +2763,11 @@
    "time": 1797627601
   },
   "BRK-B": {
-   "price": 576.17,
+   "price": 577.2,
    "cur": "USD",
-   "inr": 53215.06,
-   "prevClose": 566.6199951171875,
-   "time": 1797627714
+   "inr": 53309.73,
+   "prevClose": 576.1699829101562,
+   "time": 1797882388
   },
   "JPM": {
    "price": 304.23,
@@ -2801,7 +2801,7 @@
    "price": 3235,
    "cur": "INR",
    "inr": 3235,
-   "prevClose": 3195.89990234375,
+   "prevClose": 3221,
    "time": 1797847742
   },
   "DIXON.NS": {
@@ -2829,28 +2829,28 @@
    "price": 426.15,
    "cur": "INR",
    "inr": 426.15,
-   "prevClose": 419.20001220703125,
+   "prevClose": 423,
    "time": 1797847742
   },
   "HAL.NS": {
    "price": 5762.5,
    "cur": "INR",
    "inr": 5762.5,
-   "prevClose": 5561.5,
+   "prevClose": 5426,
    "time": 1797847742
   },
   "ETERNAL.NS": {
    "price": 401.4,
    "cur": "INR",
    "inr": 401.4,
-   "prevClose": 410.25,
+   "prevClose": 412.3500061035156,
    "time": 1797847742
   },
   "CDSL.NS": {
    "price": 1403.6,
    "cur": "INR",
    "inr": 1403.6,
-   "prevClose": 1416.300048828125,
+   "prevClose": 1416,
    "time": 1797847742
   },
   "KPITTECH.NS": {
@@ -2875,11 +2875,11 @@
    "time": 1797627601
   },
   "META": {
-   "price": 712.46,
+   "price": 722.35,
    "cur": "USD",
-   "inr": 65802.81,
-   "prevClose": 703.7999877929688,
-   "time": 1797627600
+   "inr": 66715.78,
+   "prevClose": 712.4600219726562,
+   "time": 1797882394
   },
   "TSLA": {
    "price": 393.33,
@@ -2932,7 +2932,7 @@
   }
  },
  "fx": 92.36,
- "lastCheck": "Fri, 18 Dec 2026, 21:40",
+ "lastCheck": "Tue, 22 Dec 2026, 01:16",
  "settings": {
   "model": "claude-sonnet-5-5",
   "paused": false,
@@ -3001,5 +3001,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Mon, 21 Dec 2026, 17:12"
+ "updatedAt": "Tue, 22 Dec 2026, 01:16"
 }
