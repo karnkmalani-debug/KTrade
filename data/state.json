@@ -1013,8 +1013,8 @@
     },
     {
      "date": "2026-12-22",
-     "value": 17706.41,
-     "bench": 16266.49
+     "value": 17725.33,
+     "bench": 16330.49
     }
    ],
    "bench": {
@@ -1028,21 +1028,21 @@
    },
    "risk": {
     "date": "2026-12-22",
-    "value": 17706,
-    "cashPct": 52.77,
+    "value": 17725,
+    "cashPct": 52.72,
     "largest": {
      "symbol": "XLE",
-     "pct": 25.22
+     "pct": 25.5
     },
-    "volPct": 7.06,
-    "worstDayPct": -1.4,
-    "worstMonthPct": -4.83,
-    "avgCorr": 0.15,
+    "volPct": 7.08,
+    "worstDayPct": -1.41,
+    "worstMonthPct": -4.85,
+    "avgCorr": 0.14,
     "byMarket": {
      "India": 0,
-     "US": 47.23
+     "US": 47.28
     },
-    "worstMonthLossINR": -855
+    "worstMonthLossINR": -860
    },
    "startedOn": "2026-10-24",
    "lastRunDate": "2026-12-22",
@@ -1518,6 +1518,11 @@
      "date": "2026-12-21",
      "value": 19591.13,
      "bench": 20561.72
+    },
+    {
+     "date": "2026-12-22",
+     "value": 19628.51,
+     "bench": 20492.22
     }
    ],
    "bench": {
@@ -1532,22 +1537,22 @@
     "date": "2026-10-26"
    },
    "risk": {
-    "date": "2026-12-21",
-    "value": 19591,
-    "cashPct": 13.15,
+    "date": "2026-12-22",
+    "value": 19629,
+    "cashPct": 13.12,
     "largest": {
      "symbol": "NIFTYBEES",
-     "pct": 16.38
+     "pct": 16.28
     },
-    "volPct": 9.08,
-    "worstDayPct": -1.74,
-    "worstMonthPct": -5.44,
-    "avgCorr": 0.11,
+    "volPct": 9.37,
+    "worstDayPct": -1.69,
+    "worstMonthPct": -5.5,
+    "avgCorr": 0.14,
     "byMarket": {
-     "India": 36.17,
-     "US": 50.68
+     "India": 35.88,
+     "US": 51
     },
-    "worstMonthLossINR": -1067
+    "worstMonthLossINR": -1079
    },
    "startedOn": "2026-10-24",
    "lastRunDate": "2026-12-21",
@@ -2546,8 +2551,8 @@
     },
     {
      "date": "2026-12-22",
-     "value": 20998.02,
-     "bench": 20579.27
+     "value": 21030.89,
+     "bench": 20377.68
     }
    ],
    "bench": {
@@ -2563,21 +2568,21 @@
    },
    "risk": {
     "date": "2026-12-22",
-    "value": 20998,
+    "value": 21031,
     "cashPct": 3.08,
     "largest": {
      "symbol": "HAL",
-     "pct": 27.38
+     "pct": 27.34
     },
-    "volPct": 16.25,
-    "worstDayPct": -2.86,
-    "worstMonthPct": -6.33,
-    "avgCorr": 0.19,
+    "volPct": 15.48,
+    "worstDayPct": -3.34,
+    "worstMonthPct": -6.17,
+    "avgCorr": 0.16,
     "byMarket": {
-     "India": 84.25,
-     "US": 12.67
+     "India": 84.11,
+     "US": 12.81
     },
-    "worstMonthLossINR": -1330
+    "worstMonthLossINR": -1297
    },
    "startedOn": "2026-10-24",
    "lastRunDate": "2026-12-22",
@@ -2593,11 +2598,11 @@
    "time": 1797933603
   },
   "DBC": {
-   "price": 28.46,
+   "price": 28.57,
    "cur": "USD",
-   "inr": 2640.8,
-   "prevClose": 29.170000076293945,
-   "time": 1797886800
+   "inr": 2651.19,
+   "prevClose": 28.459999084472656,
+   "time": 1797960584
   },
   "GLD": {
    "price": 331.29,
@@ -2642,11 +2647,11 @@
    "time": 1797886800
   },
   "DBA": {
-   "price": 25.78,
+   "price": 25.55,
    "cur": "USD",
-   "inr": 2392.13,
-   "prevClose": 26.239999771118164,
-   "time": 1797886800
+   "inr": 2370.53,
+   "prevClose": 25.780000686645508,
+   "time": 1797960467
   },
   "PDBC": {
    "price": 10.84,
@@ -2663,11 +2668,11 @@
    "time": 1797886800
   },
   "XLE": {
-   "price": 60.55,
+   "price": 61.29,
    "cur": "USD",
-   "inr": 5618.43,
-   "prevClose": 60.04999923706055,
-   "time": 1797886800
+   "inr": 5686.49,
+   "prevClose": 60.54999923706055,
+   "time": 1797960616
   },
   "URA": {
    "price": 30.26,
@@ -2691,11 +2696,11 @@
    "time": 1797933600
   },
   "VOO": {
-   "price": 671.6,
+   "price": 666.22,
    "cur": "USD",
-   "inr": 62029.16,
-   "prevClose": 670.7000122070312,
-   "time": 1797882394
+   "inr": 61811.89,
+   "prevClose": 672.5,
+   "time": 1797960615
   },
   "JUNIORBEES.NS": {
    "price": 781.66,
@@ -2712,11 +2717,11 @@
    "time": 1797847742
   },
   "ICICIBANK.NS": {
-   "price": 1624.4,
+   "price": 1620,
    "cur": "INR",
-   "inr": 1624.4,
-   "prevClose": 1659.5,
-   "time": 1797847742
+   "inr": 1620,
+   "prevClose": 1624.4000244140625,
+   "time": 1797934166
   },
   "RELIANCE.NS": {
    "price": 1235.5,
@@ -2775,25 +2780,25 @@
    "time": 1797847742
   },
   "QQQ": {
-   "price": 677.99,
+   "price": 663.49,
    "cur": "USD",
-   "inr": 62910.69,
-   "prevClose": 677.9000244140625,
-   "time": 1797886801
+   "inr": 61558.6,
+   "prevClose": 677.989990234375,
+   "time": 1797960618
   },
   "VXUS": {
-   "price": 77.5,
+   "price": 77.14,
    "cur": "USD",
-   "inr": 7158.36,
-   "prevClose": 76.91999816894531,
-   "time": 1797882393
+   "inr": 7157.51,
+   "prevClose": 77.58999633789062,
+   "time": 1797960610
   },
   "MSFT": {
-   "price": 458.81,
+   "price": 455.96,
    "cur": "USD",
-   "inr": 42375.51,
-   "prevClose": 452.1499938964844,
-   "time": 1797882393
+   "inr": 42304.43,
+   "prevClose": 458.760009765625,
+   "time": 1797960618
   },
   "AAPL": {
    "price": 337.76,
@@ -2824,11 +2829,11 @@
    "time": 1797886800
   },
   "BRK-B": {
-   "price": 577.2,
+   "price": 582.01,
    "cur": "USD",
-   "inr": 53309.73,
-   "prevClose": 576.1699829101562,
-   "time": 1797882388
+   "inr": 53998.89,
+   "prevClose": 577.739990234375,
+   "time": 1797960615
   },
   "JPM": {
    "price": 304.23,
@@ -2936,11 +2941,11 @@
    "time": 1797886801
   },
   "META": {
-   "price": 722.49,
+   "price": 731.49,
    "cur": "USD",
-   "inr": 67039.85,
-   "prevClose": 712.4600219726562,
-   "time": 1797886801
+   "inr": 67867.64,
+   "prevClose": 722.489990234375,
+   "time": 1797960615
   },
   "TSLA": {
    "price": 391.54,
@@ -2992,8 +2997,8 @@
    "time": 1797886801
   }
  },
- "fx": 92.79,
- "lastCheck": "Tue, 22 Dec 2026, 01:16",
+ "fx": 92.78,
+ "lastCheck": "Tue, 22 Dec 2026, 23:00",
  "settings": {
   "model": "claude-sonnet-5-5",
   "paused": false,
@@ -3062,5 +3067,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Tue, 22 Dec 2026, 16:52"
+ "updatedAt": "Tue, 22 Dec 2026, 23:00"
 }
