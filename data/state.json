@@ -157,6 +157,15 @@
    ],
    "runs": [
     {
+     "date": "2026-12-25",
+     "time": "Fri, 25 Dec 2026, 16:57",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
+    {
      "date": "2026-12-24",
      "time": "Thu, 24 Dec 2026, 16:51",
      "view": "Commodities are weak. Oil's geopolitical premium is fading after Trump ruled out new action on Iran, and US crude stocks rose unexpectedly. Gold is sliding because the market prices an 85% chance of a January Fed hike with yields above 5%. DBC is below its 50-day average with RSI near 31, and most candidates are in downtrends. I'm holding DBA and XLE and keeping about 52% cash, which has helped us beat the benchmark. Trading costs are high, so I'm waiting for a clearer entry.",
@@ -1083,7 +1092,7 @@
     "worstMonthLossINR": -871
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-24",
+   "lastRunDate": "2026-12-25",
    "lastRunWeek": "2026-12-21"
   },
   "longterm": {
@@ -1789,6 +1798,15 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-25",
+     "time": "Fri, 25 Dec 2026, 16:57",
+     "view": "Market closed today (holiday/weekend) — no trades.",
+     "actions": [],
+     "log": [],
+     "estCostUSD": 0,
+     "manual": false
+    },
     {
      "date": "2026-12-24",
      "time": "Thu, 24 Dec 2026, 16:51",
@@ -2661,7 +2679,7 @@
     "worstMonthLossINR": -1297
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-24",
+   "lastRunDate": "2026-12-25",
    "lastRunWeek": "2026-12-21"
   }
  },
@@ -3073,7 +3091,7 @@
    "time": 1798059600
   }
  },
- "fx": 92.83,
+ "fx": 92.93,
  "lastCheck": "Thu, 24 Dec 2026, 22:41",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -3143,5 +3161,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Thu, 24 Dec 2026, 22:41"
+ "updatedAt": "Fri, 25 Dec 2026, 16:57"
 }
