@@ -157,6 +157,25 @@
    ],
    "runs": [
     {
+     "date": "2026-12-31",
+     "time": "Thu, 31 Dec 2026, 17:38",
+     "view": "Commodities are in a broad risk-off downtrend, with DBC down about 21% since the start and most candidates deeply oversold below their 50-day averages. Oil is easing as Middle East supply recovers, while gold's structural demand story is intact despite the selloff. I'm staying defensive with high cash, holding XLE and DBA, and adding a small low-cost gold position.",
+     "actions": [
+      {
+       "action": "BUY",
+       "symbol": "GOLDBEES.NS",
+       "amount_inr": 4000,
+       "confidence": 0.5,
+       "reason": "Oversold gold (RSI ~30) with structural demand support, cheap India execution, diversifies away from energy and agriculture; small size given the downtrend"
+      }
+     ],
+     "log": [
+      "Skipped BUY GOLDBEES: confidence 0.5"
+     ],
+     "estCostUSD": 0.062,
+     "manual": false
+    },
+    {
      "date": "2026-12-30",
      "time": "Wed, 30 Dec 2026, 17:15",
      "view": "Commodities are in a broad downtrend. Gold fell to a one-month low near $3,550–3,600 on a stronger dollar and Fed-tightening worries, and WTI dropped below $80 as Middle East supply recovered. Every candidate is below its 50-day average, so I'm staying patient. The portfolio is about 52% cash, and it is losing less than the benchmark (-10% versus -20%).",
@@ -1124,6 +1143,11 @@
      "date": "2026-12-30",
      "value": 17878.04,
      "bench": 15838.89
+    },
+    {
+     "date": "2026-12-31",
+     "value": 17871.01,
+     "bench": 15837.04
     }
    ],
    "bench": {
@@ -1136,25 +1160,25 @@
     "date": "2026-10-26"
    },
    "risk": {
-    "date": "2026-12-30",
-    "value": 17878,
-    "cashPct": 52.27,
+    "date": "2026-12-31",
+    "value": 17871,
+    "cashPct": 52.29,
     "largest": {
      "symbol": "XLE",
-     "pct": 26.1
+     "pct": 26.05
     },
-    "volPct": 7.17,
-    "worstDayPct": -1.44,
-    "worstMonthPct": -4.93,
+    "volPct": 7.16,
+    "worstDayPct": -1.43,
+    "worstMonthPct": -4.92,
     "avgCorr": 0.13,
     "byMarket": {
      "India": 0,
-     "US": 47.73
+     "US": 47.71
     },
-    "worstMonthLossINR": -881
+    "worstMonthLossINR": -879
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-30",
+   "lastRunDate": "2026-12-31",
    "lastRunWeek": "2026-12-28"
   },
   "longterm": {
@@ -1915,6 +1939,25 @@
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-31",
+     "time": "Thu, 31 Dec 2026, 17:38",
+     "view": "India holds up well, with HAL, Eternal and Trent in profit. US large-cap tech is mixed: semiconductors are weak, while software and security names such as CRWD and PLTR show the strongest momentum. No holding is near its 12% stop-loss, so I'm making only a small, low-cost addition and otherwise letting winners run.",
+     "actions": [
+      {
+       "action": "BUY",
+       "symbol": "CRWD",
+       "amount_inr": 1300,
+       "confidence": 0.5,
+       "reason": "Deploy excess cash into a strong-momentum US cybersecurity name (+43% over 6 months, near its high). It adds US diversification at low trading cost, and the position stays small."
+      }
+     ],
+     "log": [
+      "Skipped BUY CRWD: confidence 0.5"
+     ],
+     "estCostUSD": 0.02,
+     "manual": false
+    },
     {
      "date": "2026-12-30",
      "time": "Wed, 30 Dec 2026, 17:15",
@@ -2844,6 +2887,11 @@
      "date": "2026-12-30",
      "value": 20534.46,
      "bench": 20401.5
+    },
+    {
+     "date": "2026-12-31",
+     "value": 20851.84,
+     "bench": 20438.35
     }
    ],
    "bench": {
@@ -2858,133 +2906,133 @@
     "date": "2026-10-26"
    },
    "risk": {
-    "date": "2026-12-30",
-    "value": 20534,
-    "cashPct": 9.65,
+    "date": "2026-12-31",
+    "value": 20852,
+    "cashPct": 9.51,
     "largest": {
      "symbol": "HAL",
-     "pct": 25.55
+     "pct": 26.06
     },
-    "volPct": 14.76,
-    "worstDayPct": -3.06,
-    "worstMonthPct": -5.43,
-    "avgCorr": 0.12,
+    "volPct": 15.35,
+    "worstDayPct": -2.6,
+    "worstMonthPct": -5.57,
+    "avgCorr": 0.15,
     "byMarket": {
-     "India": 77.56,
-     "US": 12.79
+     "India": 77.94,
+     "US": 12.55
     },
-    "worstMonthLossINR": -1115
+    "worstMonthLossINR": -1160
    },
    "startedOn": "2026-10-24",
-   "lastRunDate": "2026-12-30",
+   "lastRunDate": "2026-12-31",
    "lastRunWeek": "2026-12-28"
   }
  },
  "prices": {
   "NIFTYBEES.NS": {
-   "price": 285.99,
+   "price": 288.06,
    "cur": "INR",
-   "inr": 285.99,
-   "prevClose": 287.3399963378906,
-   "time": 1798624801
+   "inr": 288.06,
+   "prevClose": 285.989990234375,
+   "time": 1798711201
   },
   "DBC": {
-   "price": 27.45,
+   "price": 27.51,
    "cur": "USD",
-   "inr": 2571.38,
+   "inr": 2571.08,
    "prevClose": 27.799999237060547,
-   "time": 1798652244
+   "time": 1798664400
   },
   "GLD": {
-   "price": 324.24,
+   "price": 322.23,
    "cur": "USD",
-   "inr": 30373.18,
-   "prevClose": 329.0199890136719,
-   "time": 1798578000
+   "inr": 30115.62,
+   "prevClose": 324.239990234375,
+   "time": 1798664400
   },
   "SLV": {
-   "price": 37.08,
+   "price": 36.42,
    "cur": "USD",
-   "inr": 3473.47,
-   "prevClose": 37.720001220703125,
-   "time": 1798578000
+   "inr": 3403.81,
+   "prevClose": 37.08000183105469,
+   "time": 1798664400
   },
   "USO": {
-   "price": 133.13,
+   "price": 130.31,
    "cur": "USD",
-   "inr": 12470.95,
-   "prevClose": 135.5,
-   "time": 1798578000
+   "inr": 12178.77,
+   "prevClose": 133.1300048828125,
+   "time": 1798664400
   },
   "BNO": {
-   "price": 58.32,
+   "price": 57.07,
    "cur": "USD",
-   "inr": 5463.13,
-   "prevClose": 59.15999984741211,
-   "time": 1798578000
+   "inr": 5333.76,
+   "prevClose": 58.31999969482422,
+   "time": 1798664400
   },
   "UNG": {
-   "price": 9.06,
+   "price": 8.99,
    "cur": "USD",
-   "inr": 848.7,
-   "prevClose": 8.970000267028809,
-   "time": 1798578000
+   "inr": 840.21,
+   "prevClose": 9.0600004196167,
+   "time": 1798664400
   },
   "CPER": {
-   "price": 32.3,
+   "price": 32.55,
    "cur": "USD",
-   "inr": 3025.7,
-   "prevClose": 32.560001373291016,
-   "time": 1798578000
+   "inr": 3042.12,
+   "prevClose": 32.29999923706055,
+   "time": 1798664400
   },
   "DBA": {
-   "price": 25.35,
+   "price": 25.43,
    "cur": "USD",
-   "inr": 2374.66,
+   "inr": 2376.69,
    "prevClose": 25.450000762939453,
-   "time": 1798652187
+   "time": 1798664400
   },
   "PDBC": {
-   "price": 10.54,
+   "price": 10.44,
    "cur": "USD",
-   "inr": 987.33,
-   "prevClose": 10.670000076293945,
-   "time": 1798578000
+   "inr": 975.72,
+   "prevClose": 10.539999961853027,
+   "time": 1798664400
   },
   "GDX": {
-   "price": 75.25,
+   "price": 74.08,
    "cur": "USD",
-   "inr": 7049.04,
-   "prevClose": 76.66000366210938,
-   "time": 1798578000
+   "inr": 6923.52,
+   "prevClose": 75.25,
+   "time": 1798664400
   },
   "XLE": {
-   "price": 62.66,
+   "price": 62.67,
    "cur": "USD",
-   "inr": 5870.14,
+   "inr": 5857.14,
    "prevClose": 63.11000061035156,
-   "time": 1798652245
+   "time": 1798664400
   },
   "URA": {
-   "price": 30.13,
+   "price": 29.53,
    "cur": "USD",
-   "inr": 2822.43,
-   "prevClose": 30.420000076293945,
-   "time": 1798578000
+   "inr": 2759.87,
+   "prevClose": 30.1299991607666,
+   "time": 1798664400
   },
   "GOLDBEES.NS": {
-   "price": 101.05,
+   "price": 101.44,
    "cur": "INR",
-   "inr": 101.05,
-   "prevClose": 102.5199966430664,
-   "time": 1798624804
+   "inr": 101.44,
+   "prevClose": 101.05000305175781,
+   "time": 1798711202
   },
   "SILVERBEES.NS": {
-   "price": 137.59,
+   "price": 140.46,
    "cur": "INR",
-   "inr": 137.59,
-   "prevClose": 142.00999450683594,
-   "time": 1798624800
+   "inr": 140.46,
+   "prevClose": 137.58999633789062,
+   "time": 1798711199
   },
   "VOO": {
    "price": 672.43,
@@ -3071,11 +3119,11 @@
    "time": 1798452591
   },
   "QQQ": {
-   "price": 671.17,
+   "price": 669.63,
    "cur": "USD",
-   "inr": 62871.85,
+   "inr": 62583.62,
    "prevClose": 674.719970703125,
-   "time": 1798652248
+   "time": 1798664400
   },
   "VXUS": {
    "price": 77.69,
@@ -3113,11 +3161,11 @@
    "time": 1798135201
   },
   "NVDA": {
-   "price": 140.11,
+   "price": 136.67,
    "cur": "USD",
-   "inr": 13124.8,
-   "prevClose": 141.85000610351562,
-   "time": 1798578000
+   "inr": 12773.18,
+   "prevClose": 140.11000061035156,
+   "time": 1798664400
   },
   "BRK-B": {
    "price": 591.41,
@@ -3148,147 +3196,147 @@
    "time": 1798135201
   },
   "MID150BEES.NS": {
-   "price": 229.61,
+   "price": 230.47,
    "cur": "INR",
-   "inr": 229.61,
-   "prevClose": 230.72999572753906,
-   "time": 1798624801
+   "inr": 230.47,
+   "prevClose": 229.61000061035156,
+   "time": 1798711201
   },
   "TRENT.NS": {
-   "price": 3309.5,
+   "price": 3378,
    "cur": "INR",
-   "inr": 3309.5,
-   "prevClose": 3264,
-   "time": 1798625402
+   "inr": 3378,
+   "prevClose": 3309.5,
+   "time": 1798711783
   },
   "DIXON.NS": {
-   "price": 11400,
+   "price": 11699,
    "cur": "INR",
-   "inr": 11400,
-   "prevClose": 12120,
-   "time": 1798625402
+   "inr": 11699,
+   "prevClose": 11400,
+   "time": 1798711784
   },
   "PERSISTENT.NS": {
-   "price": 6139,
+   "price": 6136,
    "cur": "INR",
-   "inr": 6139,
-   "prevClose": 6108,
-   "time": 1798625402
+   "inr": 6136,
+   "prevClose": 6139,
+   "time": 1798711783
   },
   "POLYCAB.NS": {
-   "price": 6749.5,
+   "price": 7300,
    "cur": "INR",
-   "inr": 6749.5,
-   "prevClose": 7112.5,
-   "time": 1798625402
+   "inr": 7300,
+   "prevClose": 6749.5,
+   "time": 1798711783
   },
   "BEL.NS": {
-   "price": 401.2,
+   "price": 406.3,
    "cur": "INR",
-   "inr": 401.2,
-   "prevClose": 400,
-   "time": 1798625402
+   "inr": 406.3,
+   "prevClose": 401.20001220703125,
+   "time": 1798711783
   },
   "HAL.NS": {
-   "price": 5247.5,
+   "price": 5433,
    "cur": "INR",
-   "inr": 5247.5,
-   "prevClose": 5452,
-   "time": 1798625402
+   "inr": 5433,
+   "prevClose": 5247.5,
+   "time": 1798711783
   },
   "ETERNAL.NS": {
-   "price": 413.5,
+   "price": 417,
    "cur": "INR",
-   "inr": 413.5,
-   "prevClose": 412.3500061035156,
-   "time": 1798625402
+   "inr": 417,
+   "prevClose": 413.5,
+   "time": 1798711783
   },
   "CDSL.NS": {
-   "price": 1304.5,
+   "price": 1340,
    "cur": "INR",
-   "inr": 1304.5,
-   "prevClose": 1339.5,
-   "time": 1798625402
+   "inr": 1340,
+   "prevClose": 1304.5,
+   "time": 1798711783
   },
   "KPITTECH.NS": {
-   "price": 531.85,
+   "price": 528,
    "cur": "INR",
-   "inr": 531.85,
-   "prevClose": 539.5999755859375,
-   "time": 1798625402
+   "inr": 528,
+   "prevClose": 531.8499755859375,
+   "time": 1798711783
   },
   "BSE.NS": {
-   "price": 3966,
+   "price": 4149.9,
    "cur": "INR",
-   "inr": 3966,
-   "prevClose": 4232.7001953125,
-   "time": 1798625402
+   "inr": 4149.9,
+   "prevClose": 3966,
+   "time": 1798711784
   },
   "AVGO": {
-   "price": 397.98,
+   "price": 393.69,
    "cur": "USD",
-   "inr": 37280.78,
-   "prevClose": 404.1199951171875,
-   "time": 1798578001
+   "inr": 36794.27,
+   "prevClose": 397.9800109863281,
+   "time": 1798664401
   },
   "META": {
-   "price": 706.05,
+   "price": 705.19,
    "cur": "USD",
-   "inr": 66139.23,
+   "inr": 65907.06,
    "prevClose": 722.0700073242188,
-   "time": 1798652244
+   "time": 1798664401
   },
   "TSLA": {
-   "price": 384.24,
+   "price": 387.54,
    "cur": "USD",
-   "inr": 35993.68,
-   "prevClose": 385.8299865722656,
-   "time": 1798578000
+   "inr": 36219.49,
+   "prevClose": 384.239990234375,
+   "time": 1798664400
   },
   "AMD": {
-   "price": 476.95,
+   "price": 473.05,
    "cur": "USD",
-   "inr": 44678.29,
-   "prevClose": 484.1300048828125,
-   "time": 1798578001
+   "inr": 44211.25,
+   "prevClose": 476.95001220703125,
+   "time": 1798664401
   },
   "PLTR": {
-   "price": 208.53,
+   "price": 212.92,
    "cur": "USD",
-   "inr": 19534.05,
-   "prevClose": 206.82000732421875,
-   "time": 1798578000
+   "inr": 19899.5,
+   "prevClose": 208.52999877929688,
+   "time": 1798664400
   },
   "SMH": {
-   "price": 444.03,
+   "price": 437.14,
    "cur": "USD",
-   "inr": 41594.51,
-   "prevClose": 451.8800048828125,
-   "time": 1798578000
+   "inr": 40855.1,
+   "prevClose": 444.0299987792969,
+   "time": 1798664400
   },
   "ARKK": {
-   "price": 75.56,
+   "price": 74.67,
    "cur": "USD",
-   "inr": 7078.08,
-   "prevClose": 76.01000213623047,
-   "time": 1798578000
+   "inr": 6978.66,
+   "prevClose": 75.55999755859375,
+   "time": 1798664400
   },
   "CRWD": {
-   "price": 263.13,
+   "price": 272.1,
    "cur": "USD",
-   "inr": 24648.7,
-   "prevClose": 259.2799987792969,
-   "time": 1798578001
+   "inr": 25430.47,
+   "prevClose": 263.1300048828125,
+   "time": 1798664401
   },
   "NFLX": {
-   "price": 63.03,
+   "price": 62.28,
    "cur": "USD",
-   "inr": 5904.34,
-   "prevClose": 64.5999984741211,
-   "time": 1798578000
+   "inr": 5820.69,
+   "prevClose": 63.029998779296875,
+   "time": 1798664400
   }
  },
- "fx": 93.67,
+ "fx": 93.46,
  "lastCheck": "Wed, 30 Dec 2026, 23:07",
  "settings": {
   "model": "claude-sonnet-5-5",
@@ -3358,5 +3406,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Wed, 30 Dec 2026, 23:07"
+ "updatedAt": "Thu, 31 Dec 2026, 17:38"
 }
