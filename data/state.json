@@ -1767,6 +1767,11 @@
      "date": "2026-12-31",
      "value": 19658.11,
      "bench": 20408.57
+    },
+    {
+     "date": "2027-01-01",
+     "value": 19728.27,
+     "bench": 20506.94
     }
    ],
    "bench": {
@@ -1781,22 +1786,22 @@
     "date": "2026-10-26"
    },
    "risk": {
-    "date": "2026-12-31",
-    "value": 19658,
-    "cashPct": 8.73,
+    "date": "2027-01-01",
+    "value": 19728,
+    "cashPct": 8.7,
     "largest": {
      "symbol": "NIFTYBEES",
-     "pct": 16.12
+     "pct": 16.13
     },
-    "volPct": 9.31,
-    "worstDayPct": -1.5,
-    "worstMonthPct": -5.19,
-    "avgCorr": 0.12,
+    "volPct": 9.23,
+    "worstDayPct": -1.88,
+    "worstMonthPct": -5.21,
+    "avgCorr": 0.11,
     "byMarket": {
-     "India": 40.04,
-     "US": 51.22
+     "India": 39.99,
+     "US": 51.31
     },
-    "worstMonthLossINR": -1020
+    "worstMonthLossINR": -1027
    },
    "startedOn": "2026-10-24",
    "lastRunDate": "2026-12-28",
@@ -3101,11 +3106,11 @@
    "time": 1798797599
   },
   "VOO": {
-   "price": 661.13,
+   "price": 665.01,
    "cur": "USD",
-   "inr": 61868.45,
+   "inr": 62215.01,
    "prevClose": 670.8599853515625,
-   "time": 1798739417
+   "time": 1798750800
   },
   "JUNIORBEES.NS": {
    "price": 774.22,
@@ -3115,18 +3120,18 @@
    "time": 1798452000
   },
   "HDFCBANK.NS": {
-   "price": 847.9,
+   "price": 842.5,
    "cur": "INR",
-   "inr": 847.9,
-   "prevClose": 831.7999877929688,
-   "time": 1798711783
+   "inr": 842.5,
+   "prevClose": 847.9000244140625,
+   "time": 1798798169
   },
   "ICICIBANK.NS": {
-   "price": 1623.8,
+   "price": 1627.4,
    "cur": "INR",
-   "inr": 1623.8,
-   "prevClose": 1612,
-   "time": 1798711783
+   "inr": 1627.4,
+   "prevClose": 1623.800048828125,
+   "time": 1798798169
   },
   "RELIANCE.NS": {
    "price": 1230.4,
@@ -3192,18 +3197,18 @@
    "time": 1798750800
   },
   "VXUS": {
-   "price": 76.98,
+   "price": 77.28,
    "cur": "USD",
-   "inr": 7204.26,
+   "inr": 7229.46,
    "prevClose": 77.56999969482422,
-   "time": 1798739418
+   "time": 1798750800
   },
   "MSFT": {
-   "price": 453.22,
+   "price": 457.31,
    "cur": "USD",
-   "inr": 42412.33,
+   "inr": 42783.64,
    "prevClose": 462.1700134277344,
-   "time": 1798739418
+   "time": 1798750801
   },
   "AAPL": {
    "price": 345.67,
@@ -3234,11 +3239,11 @@
    "time": 1798750800
   },
   "BRK-B": {
-   "price": 584.74,
+   "price": 587.01,
    "cur": "USD",
-   "inr": 54719.5,
+   "inr": 54917.72,
    "prevClose": 591.3599853515625,
-   "time": 1798739415
+   "time": 1798751020
   },
   "JPM": {
    "price": 311.5,
@@ -3403,7 +3408,7 @@
   }
  },
  "fx": 93.56,
- "lastCheck": "Thu, 31 Dec 2026, 23:20",
+ "lastCheck": "Fri, 01 Jan 2027, 23:36",
  "settings": {
   "model": "claude-sonnet-5-5",
   "paused": false,
@@ -3472,5 +3477,5 @@
   "IN": 0.15,
   "US": 0.75
  },
- "updatedAt": "Fri, 01 Jan 2027, 18:06"
+ "updatedAt": "Fri, 01 Jan 2027, 23:36"
 }
